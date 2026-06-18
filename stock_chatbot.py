@@ -24,7 +24,7 @@ client = OpenAI(
 MODEL = "gpt-oss:latest"
 
 def resolve_ticker_from_message(user_message: str) -> list[str]:
-    """Ask Gemini to extract ticker symbols from a free-text message."""
+    """Ask ollama to extract ticker symbols from a free-text message."""
     response = client.chat.completions.create(
         model=MODEL,
         messages=[
